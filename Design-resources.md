@@ -5,6 +5,7 @@ Latest design mock-ups and collateral (including Illustrator files) are availabl
 
 Font Types Used:
 [Exo 2 - Google Fonts](https://www.google.com/fonts/specimen/Exo+2)
+
 [Proxima Nova - Adobe Typekit ](https://typekit.com/fonts/proxima-nova)
 
 
